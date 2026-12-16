@@ -8,7 +8,7 @@
   <a href="https://neelakanta.in/newsletter"><img src="https://img.shields.io/badge/The_Market_Lens-Read-2eb961?style=for-the-badge&labelColor=0b0f14" alt="The Market Lens"></a>
 </p>
 
-<img src="assets/terminal.svg" width="100%" alt="whoami: Neelakanta Adimulam, BBA Finance at SP Jain School of Global Management. Focus: equity research, valuation, quant models and Indian markets. Now: FOAHK 2027 group leader, BCSP 2027 team member, The Market Lens. Looking for a Summer 2027 internship in equity research or IB, virtual or hybrid.">
+<img src="assets/terminal.svg" width="100%" alt="whoami: Neelakanta Adimulam, BBA Finance at SP Jain School of Global Management. Focus: equity research, valuation, quant models and Indian markets. Now: FOAHK 2027, BCSP 2027, The Market Lens. Looking for a Summer 2027 internship in equity research or IB, virtual or hybrid.">
 
 <img src="assets/divider-models.svg" width="100%" alt="Models">
 
@@ -47,12 +47,12 @@ A sector rotation backtest with no look-ahead, trading costs and a robustness gr
 
 <img src="assets/divider-desk.svg" width="100%" alt="On the desk">
 
-| | What | My role |
-|---|---|---|
-| 🏆 | **FOAHK 2027**, Family Office Association Hong Kong case competition | Group leader, stage 1 |
-| 📈 | **Bianca Caragliano Stock Pitch 2027**, William & Mary | Team member, stage 1 |
-| 📰 | **[The Market Lens](https://neelakanta.in/newsletter)**, my newsletter on Indian markets, deals and macro | Writer |
-| 🎯 | **Summer 2027 internship** in equity research or investment banking, virtual or hybrid | [Let's talk](https://neelakanta.in) |
+| | What |
+|---|---|
+| 🏆 | **FOAHK 2027**, Family Office Association Hong Kong case competition |
+| 📈 | **Bianca Caragliano Stock Pitch 2027**, William & Mary |
+| 📰 | **[The Market Lens](https://neelakanta.in/newsletter)**, my newsletter on Indian markets, deals and macro |
+| 🎯 | **Summer 2027 internship** in equity research or investment banking, virtual or hybrid. [Let's talk](https://neelakanta.in) |
 
 <img src="assets/divider-principles.svg" width="100%" alt="How I work">
 
