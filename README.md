@@ -17,8 +17,8 @@ Every repo below is written from the maths up, ships with tests, and runs on a l
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/neelakanta-adimulam/india-dcf-valuation"><img src="assets/projects/india-dcf-valuation.gif" width="100%" alt="DCF value bridge"></a>
-<h3><a href="https://github.com/neelakanta-adimulam/india-dcf-valuation">india-dcf-valuation</a></h3>
+<a href="https://github.com/neelakanta-adimulam/dcf-valuation"><img src="assets/projects/india-dcf-valuation.gif" width="100%" alt="DCF value bridge"></a>
+<h3><a href="https://github.com/neelakanta-adimulam/dcf-valuation">dcf-valuation</a></h3>
 DCF, reverse DCF, an 11×9 WACC × growth grid, bear/base/bull scenarios and peer multiples, ending in a one-page tear sheet.<br><br>
 <code>DCF</code> <code>WACC</code> <code>reverse DCF</code> <code>comps</code>
 </td>
