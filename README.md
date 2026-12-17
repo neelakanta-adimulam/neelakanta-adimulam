@@ -49,7 +49,7 @@ A sector rotation backtest with no look-ahead, trading costs and a robustness gr
 
 | | What |
 |---|---|
-| 🏆 | **FOAHK 2027**, Family Office Association Hong Kong case competition |
+| 💼 | **FOAHK 2027**, Family Office Association Hong Kong case competition |
 | 📈 | **Bianca Caragliano Stock Pitch 2027**, William & Mary |
 | 📰 | **[The Market Lens](https://neelakanta.in/newsletter)**, my newsletter on Indian markets, deals and macro |
 | 🎯 | **Summer 2027 internship** in equity research or investment banking, virtual or hybrid. [Let's talk](https://neelakanta.in) |
